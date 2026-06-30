@@ -1,41 +1,77 @@
-<h3 align="left">“Quando tem noção de que nada importa, o universo é seu"</h3>
+<h2 align="center">Matheus Gustavo</h2>
 
-###
+<p align="center">
+  <i>"Quando você entende que nada importa, o universo é seu."</i>
+</p>
+
+<p align="center">
+  Backend Software Developer • Go • Python • Solo Indie Game Developer
+</p>
+
+---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&username=mggcmatheus" height="150" alt="stats graph"  />
-  <a href="https://github-readme-stats.vercel.app/api/top-langs?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&username=mggcmatheus">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?locale=en&hide_title=false&layout=compact&card_width=300&langs_count=5&theme=dracula&hide_border=false&username=mggcmatheus" height="150" alt="languages graph"  />
-  </a>
+
+<img
+  height="165"
+  src="https://streak-stats.demolab.com?user=mggcmatheus&theme=dracula"
+/>
+
 </div>
 
-###
+<br>
 
-<img align="right" height="150" src="https://i.imgflip.com/6kt99i.gif"  />
+<div align="center">
 
-###
+<img
+  width="100%"
+  src="https://github-readme-activity-graph.vercel.app/graph?username=mggcmatheus&theme=dracula&hide_border=true&area=true"
+/>
+
+---
+
+<img align="right" height="170" src="https://i.imgflip.com/6kt99i.gif"/>
+
+### Technologies
 
 <div align="left">
-  <img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/go/go-original.svg" height="30" width="42" alt="golang logo" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" width="42" alt="javascript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" height="30" width="42" alt="typescript logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" width="42" alt="react logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="30" width="42" alt="vuejs logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" width="42" alt="python logo"  />
+
+<img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/go/go-original.svg" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="35"/>
+
 </div>
 
-###
+---
+
+### About Me
+
+- 💼 Backend Software Developer
+- 🚀 Specialized in **Go** and **Python**
+- ⚙️ Building distributed systems, APIs and automation services
+- 🎓 Postgraduate studies in AI, Cybersecurity and Project Management
+- 🎮 Solo Indie Game Developer building **Abyssal Ascent** with Unreal Engine 5
+- 📚 Passionate about software architecture, game systems and engine programming
+
+---
+
 <div align="left">
-  <a href="https://www.linkedin.com/in/matheus-gustavo-5997a378/">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.self.so/matheusclemente">
-  <img src="https://www.self.so/logo.svg" height="35" alt="Self logo"  />
-  </a>
-</div>
 
-###
+<a href="https://www.linkedin.com/in/matheus-gustavo-5997a378/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://www.self.so/matheusclemente">
+<img src="https://www.self.so/logo.svg" height="35"/>
+</a>
+
+</div>
 
 <br clear="both">
-
-###
