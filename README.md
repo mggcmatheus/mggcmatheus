@@ -40,7 +40,6 @@
 ### Projetos públicos
 
 - [`claude-dotfiles`](https://github.com/mggcmatheus/claude-dotfiles): app em Tauri (Rust e React) que instala e mantém a configuração do Claude Code, com base, perfis, packs e hooks.
-- [`boilerplate-clean-go`](https://github.com/mggcmatheus/boilerplate-clean-go): boilerplate de clean architecture em Go.
 - [`etios-converter`](https://github.com/mggcmatheus/etios-converter): converte MP3 para o formato que o som antigo do Toyota Etios lê, em Rust.
 
 ### Em produção, com código privado
