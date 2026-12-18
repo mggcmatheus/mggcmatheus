@@ -42,6 +42,10 @@
 - [`claude-dotfiles`](https://github.com/mggcmatheus/claude-dotfiles): app em Tauri (Rust e React) que instala e mantém a configuração do Claude Code, com base, perfis, packs e hooks.
 - [`etios-converter`](https://github.com/mggcmatheus/etios-converter): converte MP3 para o formato que o som antigo do Toyota Etios lê, em Rust.
 
+### Escrevo
+
+- [Um índice gerado do código para agentes de IA](https://me.mggc.com.br/artigos/indice-de-repositorio-para-agentes/): o padrão, o A/B que medi e o que não melhorou.
+
 ### Em produção, com código privado
 
 A maior parte do que resolvo no trabalho é de empresas e não pode ser publicada. Os casos (problema, decisão e resultado) estão em [me.mggc.com.br](https://me.mggc.com.br/#casos).
