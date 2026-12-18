@@ -21,6 +21,7 @@
 - **Integrações** entre Oracle ERP e plataformas web, com ledger em PostgreSQL e máquina de estados.
 - **Mobile** em React Native e Kotlin, com sincronização offline-first.
 - **Padronização**: handbook de engenharia com ADRs e scaffolds de APIs.
+- **Games**: desenvolvo o [Abyssal](https://abyssal.mggc.com.br/) em Unity.
 
 ### Stack
 
