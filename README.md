@@ -1,77 +1,57 @@
 <h2 align="center">Matheus Gustavo</h2>
 
 <p align="center">
-  <i>"Quando você entende que nada importa, o universo é seu."</i>
+  Software Engineer · Fundador da <a href="https://mggc.com.br/">MGGC Labs</a>
 </p>
 
 <p align="center">
-  Backend Software Developer • Go • Python • Solo Indie Game Developer
+  Integrações ERP ↔ web · Go concorrente · Mobile offline-first
+</p>
+
+<p align="center">
+  <a href="https://me.mggc.com.br/">me.mggc.com.br</a> ·
+  <a href="https://www.linkedin.com/in/matheus-gustavo-garcia-clemente-5997a378/">LinkedIn</a>
 </p>
 
 ---
 
-<div align="center">
+### O que eu faço
 
-<img
-  height="165"
-  src="https://streak-stats.demolab.com?user=mggcmatheus&theme=dracula"
-/>
+- **Backend** em Go e Python: APIs, filas, workers e serviços assíncronos.
+- **Integrações** entre Oracle ERP e plataformas web, com ledger em PostgreSQL e máquina de estados.
+- **Mobile** em React Native e Kotlin, com sincronização offline-first.
+- **Padronização**: handbook de engenharia com ADRs e scaffolds de APIs.
 
-</div>
+### Stack
 
-<br>
-
-<div align="center">
-
-<img
-  width="100%"
-  src="https://github-readme-activity-graph.vercel.app/graph?username=mggcmatheus&theme=dracula&hide_border=true&area=true"
-/>
-
----
-
-<img align="right" height="170" src="https://i.imgflip.com/6kt99i.gif"/>
-
-### Technologies
-
-<div align="left">
-
-<img src="https://github.com/devicons/devicon/blob/v2.16.0/icons/go/go-original.svg" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="35"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="35"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" height="35"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="35"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="35"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="35"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="35"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="35"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="35"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg" height="35"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="35"/>
 
-</div>
+---
+
+### Projetos públicos
+
+- [`foundrykit`](https://github.com/mggcmatheus/foundrykit): CLI em Go para scaffolding de APIs e padronização de arquitetura backend.
+- [`boilerplate-clean-go`](https://github.com/mggcmatheus/boilerplate-clean-go): boilerplate de clean architecture em Go.
+- [`etios-converter`](https://github.com/mggcmatheus/etios-converter): converte MP3 para o formato que o som antigo do Toyota Etios lê, em Rust.
+
+### Em produção, com código privado
+
+A maior parte do que resolvo no trabalho é de empresas e não pode ser publicada. Os casos (problema, decisão e resultado) estão em [me.mggc.com.br](https://me.mggc.com.br/#casos).
+
+- [Billings Ease](https://www.billings-ease.com.br/): app de acompanhamento de fertilidade (Método Billings). Sou cofundador e responsável técnico.
 
 ---
 
-### About Me
-
-- 💼 Backend Software Developer
-- 🚀 Specialized in **Go** and **Python**
-- ⚙️ Building distributed systems, APIs and automation services
-- 🎓 Postgraduate studies in AI, Cybersecurity and Project Management
-- 🎮 Solo Indie Game Developer building **Abyssal Ascent** with Unreal Engine 5
-- 📚 Passionate about software architecture, game systems and engine programming
-
----
-
-<div align="left">
-
-<a href="https://www.linkedin.com/in/matheus-gustavo-5997a378/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://www.self.so/matheusclemente">
-<img src="https://www.self.so/logo.svg" height="35"/>
-</a>
-
-</div>
-
-<br clear="both">
+<p align="center">
+  <a href="https://www.linkedin.com/in/matheus-gustavo-garcia-clemente-5997a378/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
